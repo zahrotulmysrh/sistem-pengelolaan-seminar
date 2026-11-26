@@ -1,0 +1,14 @@
+# Hasil build Maven
+target/
+
+# File hasil compile
+*.class
+
+# Pengaturan editor
+.vscode/
+.idea/
+*.iml
+
+# File sistem operasi
+Thumbs.db
+.DS_Store
